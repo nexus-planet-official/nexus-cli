@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Nexus Planet CLI 0.0.1"
+git branch -M main
+git remote add origin https://github.com/nexus-planet-official/nexus-cli.git
+git push -u origin main

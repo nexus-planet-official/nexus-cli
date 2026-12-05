@@ -1,6 +1,5 @@
 'use strict';
-
-const CLI_VERSION = '0.0.1';
+const CLI_VERSION = require('../package.json').version;
 const BOT_VERSION = '10.3.0.1';
 const TAGLINE = 'The Future is Here';
 
@@ -17,7 +16,6 @@ const API = {
   reviews: `${BASE}/api/reviews`,
 };
 
-// `nexus links` / `nexus open <name>`
 const LINKS = {
   site:      { group: 'Websites',  label: 'Main Website',      url: MAIN },
   bot:       { group: 'Websites',  label: 'Bot Website',       url: `${BASE}/` },

@@ -36,15 +36,18 @@ module.exports = {
     ] },
   ],
   cli: [
-    { version: '0.0.2', date: '2026-12-05', title: 'Product browser', items: [
+    { version: '0.0.2', date: '2026-12-05', title: 'Docs & links', items: [
+      ['added', 'Repository and issues links on the npm page'],
+      ['added', 'CHANGELOG.md and LICENSE (MIT) shipped with the package'],
+      ['improved', 'README: install, update and Windows PowerShell notes'],
+      ['improved', 'CLI version is read from package.json'],
+    ] },
+    { version: '0.0.1', date: '2026-12-05', title: 'First release', items: [
       ['added', 'Keyboard menu: pick Main Website, Bot or Vanta City'],
       ['added', 'Live bot view: ticking uptime, users, servers, rating, ping chart and latest comments'],
       ['added', 'Official Discord link under every product'],
       ['added', 'Changelog by project and version (nexus changelog bot 8)'],
-      ['improved', 'Launch screen with banner and full command list'],
-    ] },
-    { version: '0.0.1', date: null, title: 'First build', items: [
-      ['added', 'Status checks and links'],
+      ['added', 'Status checks, links and legal pages'],
     ] },
   ],
 };

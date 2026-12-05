@@ -70,7 +70,7 @@ The official Discord link is shown under every product.
 
 ## Versions
 
-- CLI: `0.0.1`, read from `package.json`
+- CLI: `0.0.2`, read from `package.json`
 - Bot: `10.3.0.1`, set in `src/config.js` as `BOT_VERSION`
 
 ## Notes

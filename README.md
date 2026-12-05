@@ -78,7 +78,7 @@ The official Discord link is shown under every product.
 - The support page is not checked or pinged.
 - Vanta City is always shown as offline: it is not an official release yet.
 - Bot numbers come from `/api/public/stats`, `/api/reviews` and the live widget on bot.nexus-planet.com.
-
+- 
 ## Development
 
 Run from source:

@@ -1,0 +1,23 @@
+{
+  "name": "@nexus-planet/cli",
+  "version": "0.0.1",
+  "description": "Command-line hub for Nexus Planet: see every product, its live status and stats, and the full version history from your terminal.",
+  "homepage": "https://nexus-planet.com",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "nexus": "bin/nexus.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node bin/nexus.js",
+    "products": "node bin/nexus.js products",
+    "status": "node bin/nexus.js status",
+    "changelog": "node bin/nexus.js changelog"
+  },
+  "files": ["bin", "src", "README.md"],
+  "engines": { "node": ">=18" },
+  "keywords": ["nexus-planet", "cli", "terminal", "tui", "status", "uptime", "changelog", "studio", "products"]
+}

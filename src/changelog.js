@@ -36,6 +36,12 @@ module.exports = {
     ] },
   ],
   cli: [
+    { version: '0.0.3', date: '2026-12-09', title: 'Stability & tests', items: [
+      ['fixed', 'nexus changelog failed to start because of a stray token in src/timeline.js'],
+      ['added', 'A dependency-free test suite, run with npm test'],
+      ['added', 'CI on Node 18, 20 and 22'],
+      ['improved', 'The version shown in the README now matches package.json'],
+    ] },
     { version: '0.0.2', date: '2026-12-05', title: 'Docs & links', items: [
       ['added', 'Repository and issues links on the npm page'],
       ['added', 'CHANGELOG.md and LICENSE (MIT) shipped with the package'],

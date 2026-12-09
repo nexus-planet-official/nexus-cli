@@ -3,6 +3,22 @@
 All notable changes to `@nexus-planet/cli` are documented here.
 Versions follow Semantic Versioning.
 
+## [0.0.3] - 2026-12-09
+
+### Fixed
+- `nexus changelog` failed to start because of a stray token in `src/timeline.js`
+- The version shown in the README now matches `package.json`
+
+### Added
+- A dependency-free test suite, run with `npm test`
+- GitHub Actions workflow that runs the suite on Node 18, 20 and 22
+- `CONTRIBUTING.md`, issue templates, a pull request template and `.editorconfig`
+
+### Changed
+- `package.json` keeps the repository and issues links
+- `CHANGELOG.md` is included in the published package
+- `prepublishOnly` runs the tests before every publish
+
 ## [0.0.2] - 2026-12-05
 
 ### Added

@@ -1,5 +1,7 @@
 # Nexus Planet CLI
 
+[![CI](https://github.com/nexus-planet-official/nexus-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/nexus-planet-official/nexus-cli/actions/workflows/ci.yml)
+
 See every Nexus Planet product, its status, live stats and version history, all from your keyboard.
 
 ## Install
@@ -70,7 +72,7 @@ The official Discord link is shown under every product.
 
 ## Versions
 
-- CLI: `0.0.2`, read from `package.json`
+- CLI: `0.0.3`, read from `package.json`
 - Bot: `10.3.0.1`, set in `src/config.js` as `BOT_VERSION`
 
 ## Notes
@@ -78,7 +80,15 @@ The official Discord link is shown under every product.
 - The support page is not checked or pinged.
 - Vanta City is always shown as offline: it is not an official release yet.
 - Bot numbers come from `/api/public/stats`, `/api/reviews` and the live widget on bot.nexus-planet.com.
-- 
+
+## Testing
+
+```bash
+npm test
+```
+
+The suite uses the built-in `node:test` runner, so there is nothing to install. It covers version matching, the text helpers, the module surface and the configured links. The same command runs in CI on Node 18, 20 and 22.
+
 ## Development
 
 Run from source:
@@ -98,6 +108,10 @@ Where to edit:
 - `src/changelog.js` bot and CLI version history
 - `src/content.js` text of `nexus about`
 - `src/config.js` products, links, bot version
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the local workflow, commit style and release steps.
 
 ## License
 

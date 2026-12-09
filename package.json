@@ -12,6 +12,7 @@
     "access": "public"
   },
   "scripts": {
+    "test": "node --test",
     "start": "node bin/nexus.js",
     "products": "node bin/nexus.js products",
     "status": "node bin/nexus.js status",

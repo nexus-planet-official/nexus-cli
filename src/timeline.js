@@ -6,7 +6,8 @@ const TAGS = {
   improved: () => c.blue('↑ improved'),
   fixed:    () => c.amber('✔ fixed   '),
   note:     () => c.gray('· note    '),
-}; =
+};
+
 const vlabel = (v) => (/^\d/.test(v) ? 'v' + v : v);
 
 function matchVersion(entry, q) {
